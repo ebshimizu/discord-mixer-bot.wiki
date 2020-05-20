@@ -1,6 +1,3 @@
-Welcome to the discord-mixer-bot wiki!
-Here you'll find some (hopefully useful) info about how to get the application up and running and how to use it's functions. Continue reading for setup instructions, or browse through the other pages.
-
 # Application Setup
 
 This application requires that you have access to your own Discord bot, and that you have administrator privileges on the server you intend to use the bot in.
