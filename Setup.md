@@ -12,7 +12,7 @@ First, you'll need a bot token. I found the [Discord.js guide](https://discordjs
 
 ## Inviting the Bot
 
-Now you can login and add the bot to a server. Login by clicking "Connect" at the bottom of the application. Once logged in, you can generate an invite link with the "Invite" button. Clicking on invite will automatically open the invite link. Follow the steps to add the bot to your server. After adding the bot to a new server, you should disconnect and reconnect to refresh the server list (working on addressing that issue in a future update).
+Now you can login and add the bot to a server. Login by clicking "Connect" at the bottom of the application. Once logged in, you can invite the bot with the "Get Invite" button. Clicking on that button will automatically open the invite link. Follow the steps to add the bot to your server. After adding the bot to a new server, you should disconnect and reconnect to refresh the server list (working on addressing that issue in a future update).
 
 ## Connecting to a Voice Channel
 
