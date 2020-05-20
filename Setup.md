@@ -1,5 +1,3 @@
-# Application Setup
-
 This application requires that you have access to your own Discord bot, and that you have administrator privileges on the server you intend to use the bot in.
 
 ## Generating a Bot Token
