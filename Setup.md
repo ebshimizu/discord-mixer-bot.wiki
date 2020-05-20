@@ -6,6 +6,8 @@ This application requires that you have access to your own Discord bot, and that
 
 First, you'll need a bot token. I found the [Discord.js guide](https://discordjs.guide/preparations/setting-up-a-bot-application.html#creating-your-bot) about creating a bot and generating a token to be clear and easy to follow. Once you have the token, open the mixer and click on the "Set Token" button at the bottom. Paste your token into the dialog box and click set.
 
+![Discord Status Bar](https://i.imgur.com/8lsjGxJ.png)
+
 **A note about tokens**: As the guide states, it's very important not to publicly post the token anywhere. This application will _only_ use the token to login to Discord and play the audio that you request. It is not stored anywhere outside of your local machine. If you have doubts about this, you can inspect the code yourself. Builds are generated based on the master branch.
 
 ## Inviting the Bot
